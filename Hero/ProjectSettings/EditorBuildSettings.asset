@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 0
+    path: Assets/Holotna/Mountain/Scenes/Demo.unity
+    guid: 5762b82a549edd248a4a2c313e1de59e
+  - enabled: 1
+    path: Assets/Scenes/MenuInicio.unity
+    guid: b660c08b261b71b4795f6e2295fd314e
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 23dc2393b171014409b8c39406d9114c
+  - enabled: 1
+    path: Assets/Scenes/FinalScene.unity
+    guid: 1ad1335d26c758748b2b1034de83f124
+  - enabled: 0
+    path: Assets/Scenes/Level.unity
+    guid: 28dd2f2fa52844648a1577464022473b
+  m_configObjects: {}

@@ -1,0 +1,681 @@
+fileFormatVersion: 2
+guid: 7a2c4609e61b43348d3f222904e09986
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: BeholderMesh
+  - first:
+      1: 100002
+    second: Body
+  - first:
+      1: 100004
+    second: BottomBodyCTRL
+  - first:
+      1: 100006
+    second: EyeBallCTRL
+  - first:
+      1: 100008
+    second: EyeCTRL
+  - first:
+      1: 100010
+    second: LeftBodyCTRL
+  - first:
+      1: 100012
+    second: LowerEyelidCTRL
+  - first:
+      1: 100014
+    second: Process01
+  - first:
+      1: 100016
+    second: Process02
+  - first:
+      1: 100018
+    second: Process03
+  - first:
+      1: 100020
+    second: Process04
+  - first:
+      1: 100022
+    second: Process05
+  - first:
+      1: 100024
+    second: RearBodyCTRL
+  - first:
+      1: 100026
+    second: RightBodyCTRL
+  - first:
+      1: 100028
+    second: Root
+  - first:
+      1: 100030
+    second: //RootNode
+  - first:
+      1: 100032
+    second: TentacleA01
+  - first:
+      1: 100034
+    second: TentacleA02
+  - first:
+      1: 100036
+    second: TentacleA03
+  - first:
+      1: 100038
+    second: TentacleA04
+  - first:
+      1: 100040
+    second: TentacleA05
+  - first:
+      1: 100042
+    second: TentacleB01
+  - first:
+      1: 100044
+    second: TentacleB02
+  - first:
+      1: 100046
+    second: TentacleB03
+  - first:
+      1: 100048
+    second: TentacleB04
+  - first:
+      1: 100050
+    second: TentacleB05
+  - first:
+      1: 100052
+    second: TentacleC01
+  - first:
+      1: 100054
+    second: TentacleC02
+  - first:
+      1: 100056
+    second: TentacleC03
+  - first:
+      1: 100058
+    second: TentacleC04
+  - first:
+      1: 100060
+    second: TentacleC05
+  - first:
+      1: 100062
+    second: TentacleD01
+  - first:
+      1: 100064
+    second: TentacleD02
+  - first:
+      1: 100066
+    second: TentacleD03
+  - first:
+      1: 100068
+    second: TentacleD04
+  - first:
+      1: 100070
+    second: TentacleD05
+  - first:
+      1: 100072
+    second: TentacleE01
+  - first:
+      1: 100074
+    second: TentacleE02
+  - first:
+      1: 100076
+    second: TentacleE03
+  - first:
+      1: 100078
+    second: TentacleE04
+  - first:
+      1: 100080
+    second: TentacleE05
+  - first:
+      1: 100082
+    second: TentacleF01
+  - first:
+      1: 100084
+    second: TentacleF02
+  - first:
+      1: 100086
+    second: TentacleF03
+  - first:
+      1: 100088
+    second: TentacleF04
+  - first:
+      1: 100090
+    second: TentacleF05
+  - first:
+      1: 100092
+    second: TopBodyCTRL
+  - first:
+      1: 100094
+    second: UpperEyelidCTRL
+  - first:
+      4: 400000
+    second: BeholderMesh
+  - first:
+      4: 400002
+    second: Body
+  - first:
+      4: 400004
+    second: BottomBodyCTRL
+  - first:
+      4: 400006
+    second: EyeBallCTRL
+  - first:
+      4: 400008
+    second: EyeCTRL
+  - first:
+      4: 400010
+    second: LeftBodyCTRL
+  - first:
+      4: 400012
+    second: LowerEyelidCTRL
+  - first:
+      4: 400014
+    second: Process01
+  - first:
+      4: 400016
+    second: Process02
+  - first:
+      4: 400018
+    second: Process03
+  - first:
+      4: 400020
+    second: Process04
+  - first:
+      4: 400022
+    second: Process05
+  - first:
+      4: 400024
+    second: RearBodyCTRL
+  - first:
+      4: 400026
+    second: RightBodyCTRL
+  - first:
+      4: 400028
+    second: Root
+  - first:
+      4: 400030
+    second: //RootNode
+  - first:
+      4: 400032
+    second: TentacleA01
+  - first:
+      4: 400034
+    second: TentacleA02
+  - first:
+      4: 400036
+    second: TentacleA03
+  - first:
+      4: 400038
+    second: TentacleA04
+  - first:
+      4: 400040
+    second: TentacleA05
+  - first:
+      4: 400042
+    second: TentacleB01
+  - first:
+      4: 400044
+    second: TentacleB02
+  - first:
+      4: 400046
+    second: TentacleB03
+  - first:
+      4: 400048
+    second: TentacleB04
+  - first:
+      4: 400050
+    second: TentacleB05
+  - first:
+      4: 400052
+    second: TentacleC01
+  - first:
+      4: 400054
+    second: TentacleC02
+  - first:
+      4: 400056
+    second: TentacleC03
+  - first:
+      4: 400058
+    second: TentacleC04
+  - first:
+      4: 400060
+    second: TentacleC05
+  - first:
+      4: 400062
+    second: TentacleD01
+  - first:
+      4: 400064
+    second: TentacleD02
+  - first:
+      4: 400066
+    second: TentacleD03
+  - first:
+      4: 400068
+    second: TentacleD04
+  - first:
+      4: 400070
+    second: TentacleD05
+  - first:
+      4: 400072
+    second: TentacleE01
+  - first:
+      4: 400074
+    second: TentacleE02
+  - first:
+      4: 400076
+    second: TentacleE03
+  - first:
+      4: 400078
+    second: TentacleE04
+  - first:
+      4: 400080
+    second: TentacleE05
+  - first:
+      4: 400082
+    second: TentacleF01
+  - first:
+      4: 400084
+    second: TentacleF02
+  - first:
+      4: 400086
+    second: TentacleF03
+  - first:
+      4: 400088
+    second: TentacleF04
+  - first:
+      4: 400090
+    second: TentacleF05
+  - first:
+      4: 400092
+    second: TopBodyCTRL
+  - first:
+      4: 400094
+    second: UpperEyelidCTRL
+  - first:
+      21: 2100000
+    second: lambert1
+  - first:
+      43: 4300000
+    second: BeholderMesh
+  - first:
+      74: 7400000
+    second: Taunting
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: BeholderMesh
+  externalObjects: {}
+  materials:
+    materialImportMode: 0
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Taunting
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Taunting(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BeholderMesh
+      parentName: Taunting(Clone)
+      position: {x: -0, y: 1.4546525, z: -1.4546525}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Root
+      parentName: Taunting(Clone)
+      position: {x: -0, y: 1.2518948, z: -0.18880452}
+      rotation: {x: -0.2823171, y: 0.6483032, z: -0.2823171, w: 0.6483032}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Body
+      parentName: Root
+      position: {x: -0.27693784, y: -2.842171e-16, z: -9.765645e-18}
+      rotation: {x: 0.18566418, y: 0.77816296, z: -0.22297595, w: 0.5570215}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BottomBodyCTRL
+      parentName: Body
+      position: {x: -0.3301667, y: -8.881784e-18, z: -1.04971437e-16}
+      rotation: {x: -0.0042943484, y: 0.7070938, z: 0.0042943484, w: 0.7070938}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TopBodyCTRL
+      parentName: Body
+      position: {x: 0.3229402, y: 0.008136197, z: 1.03283505e-16}
+      rotation: {x: -0.0042943484, y: 0.7070938, z: 0.0042943484, w: 0.7070938}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftBodyCTRL
+      parentName: Body
+      position: {x: 0.005986171, y: -0.00008502161, z: 0.3365048}
+      rotation: {x: -0.0042943484, y: 0.7070938, z: 0.0042943484, w: 0.7070938}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightBodyCTRL
+      parentName: Body
+      position: {x: 0.0059880787, y: -0.00008499843, z: -0.336505}
+      rotation: {x: 0.7070938, y: 0.004294379, z: -0.7070938, w: 0.004294379}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RearBodyCTRL
+      parentName: Body
+      position: {x: -0.00236392, y: 0.29980713, z: 2.1712287e-17}
+      rotation: {x: -0.0042943484, y: 0.7070938, z: 0.0042943484, w: 0.7070938}
+      scale: {x: 1, y: 1, z: 1}
+    - name: EyeCTRL
+      parentName: Body
+      position: {x: 0.014121496, y: -0.18028742, z: -0.0000046722625}
+      rotation: {x: 0.67582875, y: 0.73705876, z: -0.00015737372, w: -0.00016055966}
+      scale: {x: 1, y: 1, z: 1}
+    - name: EyeBallCTRL
+      parentName: EyeCTRL
+      position: {x: -0.12242508, y: 0, z: -2.123726e-17}
+      rotation: {x: 0.50988054, y: 0.48992026, z: 0.50988054, w: -0.48992026}
+      scale: {x: 1, y: 1, z: 1}
+    - name: UpperEyelidCTRL
+      parentName: EyeCTRL
+      position: {x: -0.12597333, y: 0, z: -2.174815e-17}
+      rotation: {x: 0.5192684, y: 0.47995874, z: 0.5192684, w: -0.47995874}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LowerEyelidCTRL
+      parentName: EyeCTRL
+      position: {x: -0.12597333, y: 0, z: -2.174815e-17}
+      rotation: {x: 0.5538964, y: 0.4395438, z: 0.5538964, w: -0.4395438}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Process01
+      parentName: Body
+      position: {x: 0.41532007, y: -0.06365078, z: 0.086976476}
+      rotation: {x: -0.0070782397, y: 0.9969736, z: 0.013842512, w: 0.07617108}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleA01
+      parentName: Body
+      position: {x: 0.2306352, y: -0.06629878, z: 0.360397}
+      rotation: {x: 0.107946955, y: 0.85452145, z: 0.05492719, w: 0.5050977}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleA02
+      parentName: TentacleA01
+      position: {x: -0.12595019, y: -0.0011082639, z: -0.0017218025}
+      rotation: {x: 0.006763535, y: -0.06952261, z: 0.0254045, w: 0.9972339}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleA03
+      parentName: TentacleA02
+      position: {x: -0.1415501, y: 0.0009400145, z: -0.002486491}
+      rotation: {x: -0.014971686, y: 0.12095639, z: 0.059893664, w: 0.9907362}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleA04
+      parentName: TentacleA03
+      position: {x: -0.109061524, y: -0.00093126524, z: 0.0032344111}
+      rotation: {x: -0.004187384, y: 0.14963432, z: 0.034122303, w: 0.9881436}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleA05
+      parentName: TentacleA04
+      position: {x: -0.16387579, y: 4.973799e-16, z: 1.847411e-15}
+      rotation: {x: -0.33996347, y: 0.35504657, z: -0.6540296, w: 0.5749888}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleE01
+      parentName: Body
+      position: {x: 0.30838332, y: -0.17541432, z: -0.21570747}
+      rotation: {x: 0.284918, y: 0.8999959, z: -0.06820091, w: -0.32276568}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleE02
+      parentName: TentacleE01
+      position: {x: -0.10821165, y: 0.00073482766, z: -0.00046596615}
+      rotation: {x: -0.00822358, y: 0.09776854, z: 0.025023818, w: 0.9948606}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleE03
+      parentName: TentacleE02
+      position: {x: -0.117826566, y: 0.00056141696, z: -0.00008714365}
+      rotation: {x: -0.0017974883, y: -0.048020706, z: 0.012400409, w: 0.9987678}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleE04
+      parentName: TentacleE03
+      position: {x: -0.08371619, y: 0.0038046243, z: 0.0015660251}
+      rotation: {x: -0.0069316053, y: -0.05376463, z: 0.08262878, w: 0.9951049}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleE05
+      parentName: TentacleE04
+      position: {x: -0.1509459, y: 1.4210854e-16, z: 7.105427e-17}
+      rotation: {x: -0.056298338, y: -0.053662065, z: -0.68806595, w: 0.7214681}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleD01
+      parentName: Body
+      position: {x: -0.081711344, y: 0.06275735, z: -0.4112003}
+      rotation: {x: 0.083170764, y: -0.6564994, z: -0.09555511, w: 0.74361306}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleD02
+      parentName: TentacleD01
+      position: {x: -0.12007993, y: -0.0000305881, z: 0.00032291972}
+      rotation: {x: -0.0029348368, y: 0.01943595, z: -0.043814782, w: 0.9988463}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleD03
+      parentName: TentacleD02
+      position: {x: -0.15854481, y: 3.5527136e-17, z: -8.5265126e-16}
+      rotation: {x: -0.0079668285, y: -0.18060766, z: -0.042605825, w: 0.9825997}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleD04
+      parentName: TentacleD03
+      position: {x: -0.121089876, y: -0.0021229975, z: -0.0017011915}
+      rotation: {x: -0.020166157, y: -0.18084309, z: -0.07077293, w: 0.980755}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleD05
+      parentName: TentacleD04
+      position: {x: -0.122879304, y: 4.440892e-18, z: -8.5265126e-16}
+      rotation: {x: 0.002533215, y: -0.04278496, z: -0.01157918, w: 0.999014}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleB01
+      parentName: Body
+      position: {x: -0.19650842, y: -0.18561594, z: 0.3234056}
+      rotation: {x: 0.07714901, y: 0.48194572, z: 0.18822832, w: 0.85225964}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleB02
+      parentName: TentacleB01
+      position: {x: -0.10691486, y: 0.0006326949, z: -0.0039164084}
+      rotation: {x: 0.010263893, y: 0.020381864, z: -0.045167793, w: 0.99871874}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleB03
+      parentName: TentacleB02
+      position: {x: -0.14817828, y: -0.00040695496, z: 0.0031903456}
+      rotation: {x: -0.014800282, y: -0.17123123, z: -0.048414726, w: 0.9839293}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleB04
+      parentName: TentacleB03
+      position: {x: -0.12711917, y: 0.0034565036, z: -0.0054821223}
+      rotation: {x: 0.0071187722, y: -0.13318822, z: -0.03500683, w: 0.99044675}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleB05
+      parentName: TentacleB04
+      position: {x: -0.18558551, y: -3.5527135e-16, z: -4.2632563e-16}
+      rotation: {x: 0.020101821, y: -0.042504575, z: -0.005012283, w: 0.99888146}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Process04
+      parentName: Body
+      position: {x: -0.31862393, y: -0.18825479, z: -0.22134551}
+      rotation: {x: -0.04126289, y: -0.27856565, z: 0.2020911, w: 0.93800735}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleC01
+      parentName: Body
+      position: {x: -0.3912376, y: 0.05665398, z: -0.08376418}
+      rotation: {x: 0.11775002, y: 0.216558, z: -0.9477059, w: 0.2027093}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleC02
+      parentName: TentacleC01
+      position: {x: -0.09142002, y: 0.0004241267, z: 0.00048413198}
+      rotation: {x: 0.0009452459, y: 0.019203376, z: -0.0671607, w: 0.9975569}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleC03
+      parentName: TentacleC02
+      position: {x: -0.115852155, y: -0.00005150588, z: 0.00006623058}
+      rotation: {x: -0.02475544, y: 0.031814046, z: -0.012985699, w: 0.99910283}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleC04
+      parentName: TentacleC03
+      position: {x: -0.08851312, y: -0.00031688815, z: 0.00027297728}
+      rotation: {x: -0.013923349, y: 0.0733604, z: 0.030712863, w: 0.9967353}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleC05
+      parentName: TentacleC04
+      position: {x: -0.09819494, y: -7.105427e-17, z: 0}
+      rotation: {x: -0.052317336, y: 0.18954727, z: -0.009730868, w: 0.9804285}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Process03
+      parentName: Body
+      position: {x: -0.37940994, y: 0.18159904, z: 0.069168665}
+      rotation: {x: 0.025668494, y: 0.034597594, z: -0.21992841, w: 0.9745644}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleF01
+      parentName: Body
+      position: {x: 0.2477315, y: 0.2851401, z: 0.17913273}
+      rotation: {x: -0.9744091, y: 0.016568867, z: -0.13443299, w: 0.17938827}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleF02
+      parentName: TentacleF01
+      position: {x: -0.14963236, y: 0.00020698836, z: 0.0007030584}
+      rotation: {x: 0.0011187791, y: -0.00047432136, z: -0.08629595, w: 0.9962688}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleF03
+      parentName: TentacleF02
+      position: {x: -0.18701716, y: -0.00094021333, z: -0.00045952143}
+      rotation: {x: -0.0062610167, y: -0.09610777, z: -0.0005210387, w: 0.9953511}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleF04
+      parentName: TentacleF03
+      position: {x: -0.14878641, y: 0.005886283, z: 0.009470489}
+      rotation: {x: 0.054295156, y: -0.039123066, z: 0.027622372, w: 0.9973758}
+      scale: {x: 1, y: 1, z: 1}
+    - name: TentacleF05
+      parentName: TentacleF04
+      position: {x: -0.17896162, y: 2.842171e-16, z: 2.842171e-16}
+      rotation: {x: -0.024582116, y: 0.032537036, z: -0.01104001, w: 0.99910724}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Process02
+      parentName: Body
+      position: {x: -0.075669646, y: 0.1877395, z: 0.38804427}
+      rotation: {x: -0.19330706, y: 0.5848531, z: -0.13885224, w: 0.77543485}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Process05
+      parentName: Body
+      position: {x: 0.15017788, y: 0.26232937, z: -0.24951461}
+      rotation: {x: 0.488442, y: -0.41940555, z: 0.7161723, w: -0.2694822}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

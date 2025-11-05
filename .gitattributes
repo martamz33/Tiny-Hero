@@ -1,0 +1,4 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+/Hero/Assets/Holotna/Mountain/_HDRP/HDRP.unitypackage filter=lfs diff=lfs merge=lfs -text
+/Hero/Assets/Holotna/Mountain/_URP/URP.unitypackage filter=lfs diff=lfs merge=lfs -text
